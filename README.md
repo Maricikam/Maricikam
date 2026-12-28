@@ -2,7 +2,7 @@
 
 # Hi, I'm Maria 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=4th+in+the+UK+at+WorldSkills;I+build+home+labs+and+break+things+safely;Third-year+student+at+UWS" alt="4th in the UK at WorldSkills. I build home labs and break things safely. Third-year student at UWS." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=4th+in+the+UK+at+WorldSkills+UK+Finals;1st+place+team%3A+Cyber+Crime+Challenge;2+internships%3A+NWise+and+Bright+Network;5-day+Splunk+bootcamp+at+UWS;Certificates%3A+Cisco+Ethical+Hacker%2C+Azure+AI" alt="4th in the UK at WorldSkills UK Finals. 1st place team: Cyber Crime Challenge. 2 internships: NWise and Bright Network. 5-day Splunk bootcamp at UWS. Certificates: Cisco Ethical Hacker, Azure AI." />
 
 🏆 **WorldSkills UK finalist: 4th in the UK, Digital Support and Security**
 
