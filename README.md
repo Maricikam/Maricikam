@@ -12,7 +12,9 @@
 
 </div>
 
-I learn security by doing it: I set up the lab, capture the traffic, investigate the evidence, then write up what I found, including what went wrong. I also build software, most recently a team of AI agents for pharmacists.
+**I spent 7 years in pharmacy, where small details matter. Now I look for them in network traffic and disk images.**
+
+I learn by doing: build the lab, capture the traffic, follow the evidence, then write it all up, including the parts that went wrong. I build software too. My latest project is a team of AI agents that helps pharmacists spot risky prescriptions, because I know what that job is like.
 
 ## 🏆 Highlights
 
