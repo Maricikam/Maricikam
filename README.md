@@ -16,7 +16,7 @@ I learn security by doing it: I set up the lab, capture the traffic, investigate
 
 ## 🚀 Featured projects
 
-### 💊 [PharmAgent AI](https://github.com/Maricikam/pharmagent)
+### 💊 [PharmAgent AI](https://github.com/Maricikam/PharmAgent-AI)
 
 **What if a pharmacist could check a risky prescription by sending a WhatsApp message?**
 
