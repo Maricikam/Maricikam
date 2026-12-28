@@ -2,7 +2,9 @@
 
 # Hi, I'm Maria 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=WorldSkills+UK+finalist;I+build+home+labs+and+break+things+safely;Third-year+student+at+UWS" alt="WorldSkills UK finalist. I build home labs and break things safely. Third-year student at UWS." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=4th+in+the+UK+at+WorldSkills;I+build+home+labs+and+break+things+safely;Third-year+student+at+UWS" alt="4th in the UK at WorldSkills. I build home labs and break things safely. Third-year student at UWS." />
+
+🏆 **WorldSkills UK finalist: 4th in the UK, Digital Support and Security**
 
 📍 Glasgow, Scotland
 
