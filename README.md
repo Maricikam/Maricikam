@@ -24,7 +24,7 @@ A multi-agent assistant that checks drug interactions, predicts stock shortages 
 
 `Python` `FastAPI` `Claude` `PostgreSQL`
 
-[▶ Dashboard demo](https://youtu.be/BmkHsPRh1uE) · [▶ WhatsApp demo](https://youtu.be/lOdH7-khP-g)
+[▶ Dashboard demo](https://youtu.be/BmkHsPRh1uE) (turn on CC for captions) · [▶ WhatsApp demo](https://youtu.be/lOdH7-khP-g) (turn on CC for captions)
 
 ### 🛡️ [Cybersecurity internship labs](https://github.com/Maricikam/NWise-Cybersecurity-Internship)
 
